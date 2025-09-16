@@ -1,0 +1,67 @@
+body {
+    padding-top: 90px;
+    /* space for the navbar */
+    padding-right: 15px;
+    /* optional right padding */
+}
+.custom-navbar {
+    background: linear-gradient(90deg, #1f4037, #9eb2e9);
+}
+
+/* Brand gradient text */
+.brand.text-gradient {
+    background: linear-gradient(45deg, #ff6ec4, #7873f5, #42e695);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: transform 0.3s;
+}
+
+.brand.text-gradient:hover {
+    transform: scale(1.05);
+}
+
+/* Nav links */
+.nav-link-custom {
+    font-weight: 600;
+    color: white !important;
+    position: relative;
+    margin: 0 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.nav-link-custom::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, #ff6ec4, #7873f5);
+    transition: width 0.3s ease;
+}
+
+.nav-link-custom:hover::after {
+    width: 100%;
+}
+
+.nav-link-custom:hover {
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* Dropdown hover */
+.nav-dropdown-custom .dropdown-menu {
+    background: linear-gradient(180deg, #1f4037, #99f2c8);
+    border: none;
+}
+
+.nav-dropdown-custom .dropdown-item {
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.nav-dropdown-custom .dropdown-item:hover {
+    background: linear-gradient(90deg, #ff6ec4, #7873f5);
+    color: #fff;
+    font-weight: bold;
+}
